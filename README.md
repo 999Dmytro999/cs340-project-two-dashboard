@@ -1,0 +1,12 @@
+Reflection
+How do you write programs that are maintainable, readable, and adaptable?
+
+I write maintainable, readable, and adaptable programs by organizing code into reusable parts, using clear naming, and separating responsibilities. In this course, the best example was the CRUD Python module from Project One. Instead of placing MongoDB logic directly inside every notebook or dashboard callback, I created a reusable AnimalShelter class that handled create, read, update, and delete operations in one place. This made the code easier to test, easier to debug, and easier to reuse in Project Two when I connected the dashboard widgets to the database. One major advantage of working this way was that I did not have to rewrite database connection logic for every dashboard feature. In the future, this CRUD module could be reused in other dashboards, scripts, or applications that need to work with the same MongoDB database.
+
+How do you approach a problem as a computer scientist?
+
+I approach a problem as a computer scientist by breaking it into smaller parts, identifying the required inputs and outputs, and then building and testing each part step by step. In this project, I first focused on the database itself, then on the CRUD module, then on the dashboard login, then on the data table, map, filters, and charts. This approach was different from some earlier assignments because this project required integration across multiple layers, not just one isolated script. I had to think about how MongoDB, Python, Pandas, Dash, and callbacks all worked together. In the future, I would continue using a step-by-step process, testing each layer early, and making sure the design matches the client’s requirements before adding more features.
+
+What do computer scientists do, and why does it matter?
+
+Computer scientists design systems that organize data, automate tasks, solve problems, and help people make better decisions. Their work matters because technology is most useful when it turns complex information into something practical and understandable. In this project, I created a dashboard that helps Grazioso Salvare quickly identify dogs that match specific rescue-training categories. Instead of manually reviewing raw records, the company can now use filters, tables, charts, and maps to find useful information faster. This kind of work matters because it improves efficiency, reduces errors, and helps organizations make better decisions based on data.
